@@ -310,7 +310,7 @@ printf "\e[1;92m[\e[0m\e[1;77m16\e[0m\e[1;92m]\e[0m\e[1;91m Microsoft\e[0m      
 
 # Add the coded by line
 
-printf "                                                \e[1;94m CODED BY: @Adrilaw  CREDIT TO FOR SITES TEMPLETE: https://github.com/8L4NK/blackeye/\e[0m\n"
+printf "                                                \e[1;94m CODED BY: @SUMIT  \e[0m\n"
 
 
 
